@@ -70,6 +70,31 @@ docs/             Schematic PDF and images used in this README
 - [ ] Bring-up and hover test
 - [ ] Firmware (ESP-Drone / custom PID loop) and phone control
 
+## Applications
+
+- Build a palm-size Wi-Fi drone from one PCB
+- Learning flight control: IMU reading, PID loops, motor PWM
+- Student and workshop drone kit
+
+## FAQ
+
+<details><summary><b>Why make the PCB the frame?</b></summary>
+
+It removes the frame, cuts weight and makes the whole drone one board you can order.
+
+</details>
+
+<details><summary><b>How is it controlled?</b></summary>
+
+The ESP32 can be flown over Wi-Fi from a phone or PC app.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **ESP32 drone PCB** · **PCB frame quadcopter** · **ESP-drone** · **brushed micro quad** · **DIY Wi-Fi drone** · **MPU6050 drone**.
+
+
 ## Contributing
 
 Ideas, layout reviews and firmware help are welcome: [open an issue](https://github.com/Prateek-elec/esp32-drone-flight-controller/issues).
