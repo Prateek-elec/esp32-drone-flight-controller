@@ -13,6 +13,12 @@
 
 ---
 
+<p align="center">
+[![View PCB in browser](https://img.shields.io/badge/View_PCB-in_browser-6E40C9?style=for-the-badge&logo=kicad&logoColor=white)](https://kicanvas.org/?github=https://github.com/Prateek-elec/esp32-drone-flight-controller/blob/main/hardware/kicad/drone_esp32.kicad_pcb)
+[![View schematic](https://img.shields.io/badge/View-schematic-0E7490?style=for-the-badge&logo=kicad&logoColor=white)](https://kicanvas.org/?github=https://github.com/Prateek-elec/esp32-drone-flight-controller/blob/main/hardware/kicad/drone_esp32.kicad_sch)
+[![Download Gerbers](https://img.shields.io/badge/Download-Gerbers_v1.0-22C55E?style=for-the-badge&logo=github)](https://github.com/Prateek-elec/esp32-drone-flight-controller/releases/tag/v1.0)
+</p>
+
 ## Highlights
 
 - 🪶 **The PCB is the frame:** arms, motor mounts and electronics in one board.
